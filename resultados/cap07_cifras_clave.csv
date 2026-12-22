@@ -1,0 +1,14 @@
+indicador;valor;unidad;notas
+pct_abstencion_ciudad_municipales_2023;32.8;%;Abstención sobre electores, ciudad entera, municipales 2023
+pct_abstencion_ciudad_generales_2026;17.5;%;Abstención sobre electores, ciudad entera, generales 29N 2026
+n_secciones_abstencion_estructural;48;secciones;Secciones por encima del percentil 75 de abstención en las 5 elecciones
+n_secciones_abstencion_diferencial_municipal;3;secciones;Secciones con abstención alta solo en municipales 2023
+n_secciones_abstencion_diferencial_autonomica;3;secciones;Secciones con abstención alta solo en alguna autonómica
+n_secciones_sin_patron_diferencial;198;secciones;Resto de secciones
+distrito_mayor_abstencion_estructural;6;distrito;Distrito con más secciones de abstención estructural
+distrito_mayor_abstencion_municipales_2023;6;distrito;Distrito con mayor % de abstención en municipales 2023
+barrio_mayor_abstencion_municipales_2023;BARRIO ESPAÑA;barrio;Barrio con mayor % de abstención en municipales 2023 (agregación aproximada)
+n_secciones_afines_pp;105;secciones;Secciones donde el PP supera su media de ciudad en generales 2023, sobre válidos
+abstencion_total_municipales_2023;78831;personas;Abstención total en municipales 2023, ciudad entera
+abstencion_afin_total;30548;personas;Abstención en municipales 2023 en secciones afines al PP
+pct_abstencion_afin_sobre_total;38.8;%;Peso de la abstención afín sobre el total de abstención municipal 2023

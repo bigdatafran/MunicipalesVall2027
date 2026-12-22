@@ -1,0 +1,47 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Dashboard: secretos y base de datos local (se reconstruye desde st.secrets)
+dashboard/.streamlit/secrets.toml
+dashboard/usuarios.db
+
+# Datos brutos e inmutables: no hacen falta para desplegar el dashboard
+# (su cartografia ya tiene una copia pequena y autocontenida en dashboard/data/)
+Datos/
+Mapas/
+
+# Flujo de trabajo del informe: no hace falta para el despliegue del dashboard
+notebooks/
+revisiones/
+ParaTi/
+promptInicial.txt
+src/
+config/
+informe/figuras/
+informe/portada_externa/
+informe/*.pdf
+informe/anexos.md
+informe/introduccion.md
+informe/*.bak.pdf
+# ...salvo el unico fichero del informe que lee el dashboard en tiempo de ejecucion
+# (pagina Conclusiones, ver dashboard_general.md):
+informe/capitulos/*
+!informe/capitulos/14_conclusiones.md
+informe/metadatos.yaml
+informe/montaje/
+
+# Sobrante de "uv init", no se usa
+main.py
+
+# Sueltos que no deben subirse
+/ayuntamiento.jpg
+dashboard.zip
+generar contrasenias.pdf

@@ -1,0 +1,14 @@
+indicador;valor;unidad;notas
+dif_votos_ciudad_pp_generales2023_menos_municipales2023;14436;votos;Voto dual de ciudad del PP, generales 2023 menos municipales 2023 (pareja de referencia principal)
+dif_pct_ciudad_pp_generales2023_menos_municipales2023;19.9;%;Ese voto dual de ciudad como porcentaje del voto al PP en generales 2023
+dif_votos_ciudad_pp_autonomicas2022_menos_municipales2023;-8788;votos;Voto dual de ciudad del PP, autonomicas 2022 menos municipales 2023
+dif_votos_ciudad_pp_29n_menos_municipales2023;28636;votos;Voto dual de ciudad del PP, 29N 2026 menos municipales 2023 (dato orientativo)
+seccion_mayor_voto_dual_pp;10054;seccion;Seccion con mayor voto dual favorable del PP a recuperar (generales 2023 menos municipales 2023)
+dif_puntos_seccion_mayor_voto_dual_pp;12.2;puntos;Voto dual en esa seccion, en puntos sobre electores
+distrito_mayor_voto_dual_pp;2;distrito;Distrito con mayor voto dual favorable del PP (generales 2023 menos municipales 2023)
+barrio_mayor_voto_dual_pp;COVARESA;barrio;Barrio con mayor voto dual favorable del PP (agregacion aproximada)
+n_secciones_con_voto_dual_pp_positivo;251;secciones;Numero de secciones donde el PP rinde mas en generales 2023 que en municipales 2023
+voto_dual_medio_pp_generales2023;5.9;puntos;Voto dual medio del PP por seccion, generales 2023 menos municipales 2023
+voto_dual_medio_psoe_generales2023;1.5;puntos;Voto dual medio del PSOE por seccion, generales 2023 menos municipales 2023
+voto_dual_medio_vox_generales2023;2.1;puntos;Voto dual medio de Vox por seccion, generales 2023 menos municipales 2023
+voto_dual_medio_izqalt_generales2023;1.0;puntos;Voto dual medio de la izquierda alternativa por seccion, generales 2023 menos municipales 2023

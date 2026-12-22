@@ -1,0 +1,13 @@
+escenario;candidatura;concejales;mayoria_absoluta_candidatura
+real_2023;PP;11;False
+real_2023;PSOE;11;False
+real_2023;Vox;3;False
+real_2023;Toma la Palabra;2;False
+union_pp_vox;PP+Vox;14;True
+union_pp_vox;PSOE;11;False
+union_pp_vox;Toma la Palabra;2;False
+union_psoe_tlp;PSOE+Valladolid Toma la Palabra;13;False
+union_psoe_tlp;PP;11;False
+union_psoe_tlp;Vox;3;False
+union_pp_vox_y_psoe_tlp;PP+Vox;14;True
+union_pp_vox_y_psoe_tlp;PSOE+Valladolid Toma la Palabra;13;False

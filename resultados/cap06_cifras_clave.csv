@@ -1,0 +1,14 @@
+indicador;valor;unidad;notas
+n_secciones_bastion;47;secciones;Secciones por encima del percentil 75 del PP (sobre válidos) en las 5 elecciones
+n_secciones_zona_crecimiento;162;secciones;Secciones con tendencia positiva del PP, sin ser bastión ni zona débil
+n_secciones_feudo_en_retroceso;0;secciones;Secciones fuertes en 2022-2023 con tendencia negativa hasta el 29N
+n_secciones_zona_debil;43;secciones;Secciones por debajo del percentil 25 del PP (sobre válidos) en las 5 elecciones, o sin tendencia de mejora
+seccion_mejor_resultado_29n;01006;secc_id;Sección con mayor % del PP sobre válidos en el 29N de 2026
+pct_pp_validos_mejor_seccion_29n;69.1;%;% del PP sobre válidos en esa sección, 29N 2026
+seccion_peor_resultado_29n;04011;secc_id;Sección con menor % del PP sobre válidos en el 29N de 2026
+pct_pp_validos_peor_seccion_29n;9.0;%;% del PP sobre válidos en esa sección, 29N 2026
+seccion_mayor_margen_crecimiento;04011;secc_id;Sección con mayor margen de crecimiento (máximo histórico 2022-2026 menos 29N, sobre electores)
+margen_crecimiento_maximo;1.6;pp;Margen de crecimiento de esa sección, en puntos sobre electores
+margen_crecimiento_medio_ciudad;0.0;pp;Margen de crecimiento medio de las 252 secciones, en puntos sobre electores
+variacion_media_municipal2023_29n;11.2;pp;Variación media del PP por sección, municipales 2023 a 29N, en puntos sobre electores
+variacion_media_autonomica_2022_2026;4.4;pp;Variación media del PP por sección, autonómicas 2022 a 2026, en puntos sobre electores

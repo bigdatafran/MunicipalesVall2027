@@ -1,0 +1,13 @@
+indicador;valor;unidad;notas
+renta_neta_persona_ciudad_2024;17378.0;euros/año;Media ponderada por población (ADRH 2024), por sección
+gini_ciudad_2024;27.1;índice (0-100);Media ponderada por población (ADRH 2024), por sección
+pct_ingreso_pensiones_ciudad_2024;27.2;%;Media ponderada por población (ADRH 2024), por sección
+variacion_media_renta_persona_2015_2024_pct;38.3;%;Media ponderada por población (ADRH 2024) de la variación por sección, 2015 a 2024, en euros corrientes
+seccion_renta_persona_mas_alta_2024;01003;secc_id;Sección con mayor renta neta media por persona, ADRH 2024
+seccion_renta_persona_mas_baja_2024;04011;secc_id;Sección con menor renta neta media por persona, ADRH 2024
+seccion_mas_desigual_gini_2024;02001;secc_id;Sección con mayor índice de Gini, ADRH 2024
+seccion_mayor_crecimiento_renta_2015_2024;09002;secc_id;Sección con mayor variación porcentual de la renta neta por persona, 2015-2024
+seccion_mayor_caida_posicion_relativa_2015_2024;07022;secc_id;Sección con mayor caída de percentil de renta (peor cambio de posición relativa), 2015-2024
+distrito_renta_mas_alta_2024;1;distrito;Distrito con mayor renta neta media por persona (ponderada), ADRH 2024
+distrito_renta_mas_baja_2024;4;distrito;Distrito con menor renta neta media por persona (ponderada), ADRH 2024
+ratio_renta_entre_distrito_mas_alto_y_mas_bajo_2024;2.2;ratio;Renta neta media por persona del distrito más alto entre la del más bajo, ADRH 2024

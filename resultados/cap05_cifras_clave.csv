@@ -1,0 +1,15 @@
+indicador;valor;unidad;notas
+pp_pct_validos_autonomicas_2022;30.7;%;PP sobre votos válidos, autonómicas 2022
+pp_pct_validos_municipales_2023;36.2;%;PP sobre votos válidos, municipales 2023
+pp_pct_validos_generales_2023;40.4;%;PP sobre votos válidos, generales 2023
+pp_pct_validos_autonomicas_2026;36.6;%;PP sobre votos válidos, autonómicas 2026
+pp_pct_validos_generales_2026_29n;43.8;%;PP sobre votos válidos, generales 29N 2026 (escrutinio provisional)
+diferencia_pp_municipal_vs_media_otras_convocatorias;-1.7;pp;% PP municipal 2023 menos la media simple del % PP en las otras 4 convocatorias
+escanos_pp_municipales_2023;11;concejales;Reparto D'Hondt calculado, 27 concejales, barrera 5% (coincide con el resultado oficial)
+escanos_psoe_municipales_2023;11;concejales;Reparto D'Hondt calculado (coincide con el resultado oficial)
+escanos_vox_municipales_2023;3;concejales;Reparto D'Hondt calculado (coincide con el resultado oficial)
+escanos_toma_la_palabra_municipales_2023;2;concejales;Reparto D'Hondt calculado (coincide con el resultado oficial)
+distrito_pp_mas_fuerte_municipales_2023;1;distrito;% PP sobre válidos de 59.7%
+distrito_pp_mas_debil_municipales_2023;4;distrito;% PP sobre válidos de 29.4%
+barrio_pp_mas_fuerte_municipales_2023;PLAZA MAYOR;barrio;% PP sobre válidos de 54.3% (agregación aproximada)
+barrio_pp_mas_debil_municipales_2023;BARRIO ESPAÑA;barrio;% PP sobre válidos de 21.1% (agregación aproximada)

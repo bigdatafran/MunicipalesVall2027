@@ -1,0 +1,20 @@
+indicador;valor;unidad;notas
+n_secciones_prioridad_alta;85;secciones;Secciones en nivel de prioridad alta (indice >= cuantil 0,67), sobre las 256 secciones del 29N
+n_secciones_prioridad_media;86;secciones;Secciones en nivel de prioridad media (entre los cuantiles 0,33 y 0,67 del indice)
+n_secciones_mantenimiento;85;secciones;Secciones en nivel de mantenimiento (indice < cuantil 0,33)
+electores_en_secciones_prioridad_alta;91796;electores;Suma de electores (29N 2026) en las secciones de prioridad alta
+pct_electores_en_secciones_prioridad_alta;37.9;%;Porcentaje de electores municipales en secciones de prioridad alta
+seccion_indice_mas_alto;10043;seccion;Seccion con el indice de priorizacion mas alto de las 256
+indice_seccion_mas_alto;0.57;indice 0-1;Valor del indice de esa seccion
+motivo_principal_seccion_mas_alto;mucha abstencion de votante afin al PP;motivo;Componente que mas contribuye al indice de esa seccion
+n_secciones_nucleo_duro;75;secciones;Secciones de prioridad alta en el indice base y en las 8 variantes del analisis de sensibilidad
+electores_nucleo_duro;83047;electores;Suma de electores en las secciones del nucleo duro
+n_secciones_marcadas_para_revision;1;secciones;Secciones infrarrendidas (cap. 11) que el indice deja en mantenimiento, marcadas para revision manual
+distrito_mayor_pct_electores_prioridad_alta;1;distrito;Distrito con mayor porcentaje de sus electores en secciones de prioridad alta
+pct_electores_prioridad_alta_ese_distrito;100.0;%;Porcentaje de electores de ese distrito en secciones de prioridad alta
+barrio_mayor_pct_electores_prioridad_alta;COVARESA;barrio;Barrio (agregacion aproximada) con mayor porcentaje de sus electores en secciones de prioridad alta
+pct_electores_prioridad_alta_ese_barrio;100.0;%;Porcentaje de electores de ese barrio en secciones de prioridad alta
+variante_sensibilidad_mayor_cambio;perfil_favorable_menos_10_puntos;variante;Variante de sensibilidad (peso +-10 puntos) que mas secciones cambia de nivel
+n_secciones_cambian_variante_mayor_cambio;20;secciones;Numero de secciones que cambian de nivel en esa variante
+variante_sensibilidad_menor_cambio;margen_crecimiento_mas_10_puntos;variante;Variante de sensibilidad (peso +-10 puntos) que menos secciones cambia de nivel
+n_secciones_cambian_variante_menor_cambio;0;secciones;Numero de secciones que cambian de nivel en esa variante

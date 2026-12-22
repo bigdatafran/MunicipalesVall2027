@@ -1,0 +1,15 @@
+indicador;valor;unidad;notas
+escenario_a_concejales_pp;12;concejales;"Escenario A (municipales 2023 con 29 concejales, mismas candidaturas y votos reales); escenario, no pronostico"
+escenario_a_concejales_psoe;12;concejales;"Escenario A; escenario, no pronostico"
+escenario_a_concejales_vox;3;concejales;"Escenario A; escenario, no pronostico"
+escenario_b_concejales_pp;13;concejales;"Escenario B (29N trasladado a lo municipal con el factor historico por seccion y bloque); escenario, no pronostico"
+escenario_c_concejales_pp;13;concejales;"Escenario C (autonomicas 2026 trasladadas a lo municipal); escenario, no pronostico"
+escenario_a_pct_pp_validos;36.2;%;Porcentaje real del PP sobre validos en municipales 2023 (base del escenario A)
+escenario_b_pct_pp_validos;42.1;%;Porcentaje proyectado del PP sobre validos proyectados en el escenario B
+escenario_c_pct_pp_validos;42.3;%;Porcentaje proyectado del PP sobre validos proyectados en el escenario C
+votos_que_sobran_pp_ultimo_concejal_escenario_a;349;votos;Escenario A: margen de votos sobre el minimo necesario para su ultimo concejal, dejando fijo el resto
+votos_que_faltan_pp_concejal_mas_escenario_a;5668;votos;Escenario A: votos que le faltarian al PP para un concejal mas, dejando fijo el resto
+votos_diferencia_pp_mayoria_absoluta_escenario_a;-30210;votos;Escenario A: diferencia de votos respecto al minimo necesario para 15 concejales (positivo = sobran)
+votos_que_sobran_pp_ultimo_concejal_escenario_b;4260;votos;Escenario B: margen de votos sobre el minimo necesario para su ultimo concejal, dejando fijo el resto
+votos_que_sobran_pp_ultimo_concejal_escenario_c;2072;votos;Escenario C: margen de votos sobre el minimo necesario para su ultimo concejal, dejando fijo el resto
+escenarios_candidatura_mas_cercana_barrera_a;Ciudadanos;candidatura;Candidatura mas cercana a la barrera del 5% en el escenario A

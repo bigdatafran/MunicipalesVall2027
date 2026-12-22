@@ -1,0 +1,18 @@
+indicador;valor;unidad;notas
+pearson_pp_renta_municipales_2023;0.872;coef. Pearson;Correlacion ponderada entre % de PP (municipales 2023) y renta neta por persona. Relacion entre secciones
+pearson_pp_edad_municipales_2023;0.286;coef. Pearson;Correlacion ponderada entre % de PP (municipales 2023) y edad media de la seccion
+pearson_pp_extranjera_municipales_2023;-0.341;coef. Pearson;Correlacion ponderada entre % de PP (municipales 2023) y % de poblacion extranjera
+pearson_vox_extranjera_generales_2026;-0.08;coef. Pearson;Correlacion ponderada entre % de Vox (29N 2026) y % de poblacion extranjera
+r2_regresion_pp_municipales_2023;0.819;R2;R2 de la regresion del % de PP (municipales 2023) sobre renta, edad media, % 65+, % extranjera y peso de pensiones
+r2_regresion_pp_generales_2026;0.871;R2;R2 de la regresion del % de PP (29N 2026) sobre las mismas 5 variables de perfil
+k_clusters_elegido;4;grupos;Numero de grupos de la tipologia de secciones (k-means), elegido por mayor silueta media entre k=4 y k=7
+silueta_media_k_elegido;0.3167;coef. silueta;Silueta media del k-means con el numero de grupos elegido
+seccion_mas_infrarrendida_municipales_2023;01003;seccion;Seccion donde el PP rinde mas por debajo de lo que predice su perfil sociodemografico (municipales 2023)
+residuo_seccion_mas_infrarrendida_pts;-16.71;puntos;Residuo (PP observado menos PP predicho) de esa seccion
+seccion_mas_sobrerrendida_municipales_2023;11014;seccion;Seccion donde el PP rinde mas por encima de lo que predice su perfil sociodemografico (municipales 2023)
+residuo_seccion_mas_sobrerrendida_pts;12.12;puntos;Residuo (PP observado menos PP predicho) de esa seccion
+cluster_mas_favorable_pp;voto PP fuerte y renta alta;tipologia;Grupo de la tipologia con mayor % medio de PP (municipales 2023)
+pct_pp_medio_cluster_mas_favorable;48.8;%;% medio de PP (municipales 2023) en ese grupo
+cluster_menos_favorable_pp;participación baja y alta población extranjera;tipologia;Grupo de la tipologia con menor % medio de PP (municipales 2023)
+pct_pp_medio_cluster_menos_favorable;25.3;%;% medio de PP (municipales 2023) en ese grupo
+perfil_favorable_medio_ciudad;0.423;indice 0-1;Media del indicador perfil_favorable en las 252 secciones (insumo del capitulo 12, peso_perfil=0,15)

@@ -1,0 +1,18 @@
+indicador;valor;unidad;notas
+pct_participacion_ciudad_29n;82.5;%;Participacion sobre electores, ciudad entera, 29N (256 secciones originales)
+pct_participacion_ciudad_municipales_2023;67.2;%;Participacion sobre electores, ciudad entera, municipales 2023
+dif_29n_menos_municipales_2023_ciudad;15.3;puntos;Diferencia de participacion de ciudad, 29N menos municipales 2023
+seccion_max_participacion_29n;11044;seccion;Seccion con mas participacion en el 29N (256 secciones originales)
+seccion_min_participacion_29n;04011;seccion;Seccion con menos participacion en el 29N (256 secciones originales)
+seccion_mayor_desmovilizacion_municipal;06031;seccion;Seccion con mayor caida de participacion del 29N a las municipales de 2023 (252 secciones)
+dif_seccion_mayor_desmovilizacion_municipal;23.4;puntos;Diferencia de participacion en esa seccion
+distrito_mayor_caida_municipal;12;distrito;Distrito con mayor caida de participacion del 29N a las municipales de 2023
+barrio_mayor_caida_municipal;PUENTE DUERO;barrio;Barrio con mayor caida de participacion del 29N a las municipales de 2023 (agregacion aproximada)
+corr_pearson_participacion_pct_pp_29n;0.741;coef. Pearson;Correlacion ponderada por electores entre participacion y %PP sobre validos, 29N (252 secciones)
+corr_pearson_participacion_pct_psoe_29n;-0.758;coef. Pearson;Correlacion ponderada por electores entre participacion y %PSOE sobre validos, 29N
+corr_pearson_participacion_pct_vox_29n;-0.011;coef. Pearson;Correlacion ponderada por electores entre participacion y %Vox sobre validos, 29N
+corr_pearson_participacion_pct_izqalt_29n;-0.213;coef. Pearson;Correlacion ponderada por electores entre participacion y %izquierda alternativa sobre validos, 29N
+pendiente_variacion_pp_muni2023_29n;-0.013;puntos de participacion por punto de PP;Regresion ponderada: variacion de participacion frente a variacion de %PP, municipales 2023 -> 29N
+p_valor_pendiente_muni2023_29n;0.7966;p-valor;P-valor de la pendiente anterior (no significativo si es mayor que 0,05)
+pendiente_variacion_pp_generales2023_29n;-0.208;puntos de participacion por punto de PP;Regresion ponderada: variacion de participacion frente a variacion de %PP, generales 2023 -> 29N
+p_valor_pendiente_generales2023_29n;0.0002;p-valor;P-valor de la pendiente anterior

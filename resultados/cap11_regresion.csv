@@ -1,0 +1,11 @@
+eleccion;variable_perfil;coeficiente_estandarizado;r2
+municipales_2023;renta_neta_persona;8.648;0.819
+municipales_2023;pct_65_mas_2024;3.285;0.819
+municipales_2023;pct_ingreso_pensiones;-2.114;0.819
+municipales_2023;pct_extranjera_2026;1.215;0.819
+municipales_2023;edad_media_2024;0.422;0.819
+generales_2026;renta_neta_persona;10.444;0.871
+generales_2026;edad_media_2024;1.615;0.871
+generales_2026;pct_extranjera_2026;0.666;0.871
+generales_2026;pct_ingreso_pensiones;-0.285;0.871
+generales_2026;pct_65_mas_2024;-0.242;0.871

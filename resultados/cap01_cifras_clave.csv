@@ -1,0 +1,21 @@
+indicador;valor;unidad;notas
+num_elecciones_cargadas;5;elecciones;generales_2023, municipales_2023, autonomicas_2022, autonomicas_2026, generales_2026 (29N)
+num_mesas_total;1847;mesas;Suma de mesas de las 5 elecciones
+num_incidencias;0;mesas;Mesas con participacion >95% o <30%, o con nulos >5% sobre votantes
+num_secciones_censo_comunitario;0;secciones;Secciones (de 252) con censo municipal 2023 > censo generales 2023 en mas de 3%
+decision_censo_cera_municipales_2023;censo_de_escrutinio_municipal;categoria;"censo_cera coincide con censo_ine en 349/366 mesas (95,4%); censo_cere corresponde al CERE del INE (CERE UE + CERE Acuerdos, sin desglosar en el fichero, no es CERA), 732 electores en total, votantes_cere=0 en las 366 mesas (fuente: INE, El Censo Electoral, https://www.ine.es/dyngs/CEL/index.htm?cid=47)"
+electores_autonomicas_2022;240963.0;electores;Suma de electores de todas las mesas de la eleccion
+votantes_autonomicas_2022;162153.0;votantes;Suma de votantes de todas las mesas de la eleccion
+participacion_autonomicas_2022;67.3;%;Votantes sobre electores
+electores_generales_2023;240137.0;electores;Suma de electores de todas las mesas de la eleccion
+votantes_generales_2023;181035.0;votantes;Suma de votantes de todas las mesas de la eleccion
+participacion_generales_2023;75.4;%;Votantes sobre electores
+electores_municipales_2023;240651.0;electores;Suma de electores de todas las mesas de la eleccion
+votantes_municipales_2023;161820.0;votantes;Suma de votantes de todas las mesas de la eleccion
+participacion_municipales_2023;67.2;%;Votantes sobre electores
+electores_autonomicas_2026;241600.0;electores;Suma de electores de todas las mesas de la eleccion
+votantes_autonomicas_2026;167562.0;votantes;Suma de votantes de todas las mesas de la eleccion
+participacion_autonomicas_2026;69.4;%;Votantes sobre electores
+electores_generales_2026;242045.0;electores;Suma de electores de todas las mesas de la eleccion
+votantes_generales_2026;199704.0;votantes;Suma de votantes de todas las mesas de la eleccion
+participacion_generales_2026;82.5;%;Votantes sobre electores

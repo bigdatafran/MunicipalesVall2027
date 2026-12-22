@@ -1,0 +1,13 @@
+indicador;valor;unidad;notas
+secciones_vigentes_252;252.0;secciones;Seccionado del INE a 1-1-2026, municipio de Valladolid (47186)
+distritos;12.0;distritos;Agregación exacta por CDIS
+secciones_autonomicas_2022;258.0;secciones;Antes de plegar al esquema de 252
+secciones_generales_2026_29n;256.0;secciones;Antes de plegar al esquema de 252
+secciones_desaparecidas_autonomicas_2022;6.0;secciones;"01007,02009,04023,05007,08016,11013; cruce geométrico sc2sc, peso 1,0"
+secciones_nuevas_29n;4.0;secciones;"04042,11044,11045,11046; inferencia estadística censo+mesas, peso 1,0"
+secciones_29n_menor_confianza;2.0;secciones;11044 y 11046 (mayor diferencia relativa de censo frente a autonómicas 2026: +10,3 % y +7,3 %)
+diferencia_relativa_maxima_29n;10.3;%;Sección 11041->11044, censo 29N (madre+hija) frente a autonómicas 2026
+diferencia_relativa_minima_29n;2.7;%;Sección 11036->11045, censo 29N (madre+hija) frente a autonómicas 2026
+barrios;46.0;barrios;Capa oficial del Ayuntamiento de Valladolid (gisava.valladolid.es), descarga 18-12-2026
+secciones_partidas_entre_barrios;21.0;secciones;"De 252; umbral de asignación 90 % (config/parametros.toml, [barrios].umbral_asignacion), tras filtrar ruido de digitalización <1 %"
+secciones_enteras_en_un_barrio;231.0;secciones;"De 252; asignación directa al barrio con ≥90 % de la superficie de la sección"

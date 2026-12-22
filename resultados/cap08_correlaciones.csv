@@ -1,0 +1,7 @@
+bloque;pearson_ponderado;spearman_ponderado;tipo;pendiente_pp_en_pts;ic95_pendiente_bajo_pts;ic95_pendiente_alto_pts;p_valor_pendiente;r2_ponderado;n
+PP;0.741;0.744;nivel_participacion_vs_pct_bloque_29n;;;;;;
+PSOE;-0.758;-0.753;nivel_participacion_vs_pct_bloque_29n;;;;;;
+Vox;-0.011;0.001;nivel_participacion_vs_pct_bloque_29n;;;;;;
+izquierda_alternativa;-0.213;-0.312;nivel_participacion_vs_pct_bloque_29n;;;;;;
+municipales_2023_a_29n;-0.016;0.02;variacion_participacion_vs_variacion_pp;-0.013;-0.112;0.086;0.7966;0.0;252.0
+generales_2023_a_29n;-0.233;-0.212;variacion_participacion_vs_variacion_pp;-0.208;-0.316;-0.1;0.0002;0.055;252.0

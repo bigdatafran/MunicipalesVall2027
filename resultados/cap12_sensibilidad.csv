@@ -1,0 +1,9 @@
+peso_modificado;direccion;peso_nuevo;n_secciones_cambian_nivel;pct_secciones_cambian_nivel;electores_en_secciones_que_cambian
+margen_crecimiento;mas_10_puntos;0.4;0;0.0;0
+margen_crecimiento;menos_10_puntos;0.2;6;2.3;5608
+abstencion_afin;mas_10_puntos;0.4;6;2.3;4752
+abstencion_afin;menos_10_puntos;0.2;6;2.3;5236
+voto_dual;mas_10_puntos;0.35;10;3.9;7862
+voto_dual;menos_10_puntos;0.15;14;5.5;11316
+perfil_favorable;mas_10_puntos;0.25;16;6.2;14491
+perfil_favorable;menos_10_puntos;0.05;20;7.8;17001

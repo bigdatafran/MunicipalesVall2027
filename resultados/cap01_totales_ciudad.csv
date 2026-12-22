@@ -1,0 +1,158 @@
+eleccion;nivel;etiqueta;valor
+autonomicas_2022;total;electores;240963.0
+autonomicas_2022;total;votantes;162153.0
+autonomicas_2022;total;nulos;1384.0
+autonomicas_2022;total;blancos;1583.0
+autonomicas_2022;total;validos;160769.0
+autonomicas_2022;total;candidaturas;159186.0
+autonomicas_2022;total;n_mesas;372.0
+autonomicas_2022;total;n_secciones;258.0
+autonomicas_2022;total;participacion_electores;0.6729373389275531
+autonomicas_2022;total;pct_nulos_sobre_votantes;0.008535148902579663
+autonomicas_2022;total;pct_blancos_sobre_validos;0.009846425616878877
+autonomicas_2026;total;electores;241600.0
+autonomicas_2026;total;votantes;167562.0
+autonomicas_2026;total;nulos;1616.0
+autonomicas_2026;total;blancos;2758.0
+autonomicas_2026;total;validos;165946.0
+autonomicas_2026;total;candidaturas;163188.0
+autonomicas_2026;total;n_mesas;369.0
+autonomicas_2026;total;n_secciones;252.0
+autonomicas_2026;total;participacion_electores;0.6935513245033113
+autonomicas_2026;total;pct_nulos_sobre_votantes;0.009644191403778899
+autonomicas_2026;total;pct_blancos_sobre_validos;0.016619864293203813
+generales_2023;total;electores;240137.0
+generales_2023;total;votantes;181035.0
+generales_2023;total;nulos;1373.0
+generales_2023;total;blancos;1319.0
+generales_2023;total;validos;179662.0
+generales_2023;total;candidaturas;178343.0
+generales_2023;total;n_mesas;366.0
+generales_2023;total;n_secciones;252.0
+generales_2023;total;participacion_electores;0.753882158934275
+generales_2023;total;pct_nulos_sobre_votantes;0.007584168807136742
+generales_2023;total;pct_blancos_sobre_validos;0.0073415636027651925
+generales_2026;total;electores;242045.0
+generales_2026;total;votantes;199704.0
+generales_2026;total;nulos;1742.0
+generales_2026;total;blancos;3339.0
+generales_2026;total;validos;197962.0
+generales_2026;total;candidaturas;194623.0
+generales_2026;total;n_mesas;374.0
+generales_2026;total;n_secciones;256.0
+generales_2026;total;participacion_electores;0.8250697184407858
+generales_2026;total;pct_nulos_sobre_votantes;0.00872290990666186
+generales_2026;total;pct_blancos_sobre_validos;0.01686687344035724
+municipales_2023;total;electores;240651.0
+municipales_2023;total;votantes;161820.0
+municipales_2023;total;nulos;1319.0
+municipales_2023;total;blancos;1653.0
+municipales_2023;total;validos;160501.0
+municipales_2023;total;candidaturas;158848.0
+municipales_2023;total;n_mesas;366.0
+municipales_2023;total;n_secciones;252.0
+municipales_2023;total;participacion_electores;0.6724260443546879
+municipales_2023;total;pct_nulos_sobre_votantes;0.008151032010876282
+municipales_2023;total;pct_blancos_sobre_validos;0.010299001252328646
+autonomicas_2022;partido;Ciudadanos;12272.0
+autonomicas_2022;partido;España Vaciada;2116.0
+autonomicas_2022;partido;FE de las JONS;109.0
+autonomicas_2022;partido;PACMA;981.0
+autonomicas_2022;partido;PCAS-TC-RC;378.0
+autonomicas_2022;partido;PCTE;224.0
+autonomicas_2022;partido;PP;49354.0
+autonomicas_2022;partido;PSOE;52217.0
+autonomicas_2022;partido;PUM+J;401.0
+autonomicas_2022;partido;Podemos-IU-Alianza Verde;12158.0
+autonomicas_2022;partido;Unión Regionalista;218.0
+autonomicas_2022;partido;Vox;28652.0
+autonomicas_2022;partido;XAV;106.0
+autonomicas_2026;partido;Ciudadanos;1198.0
+autonomicas_2026;partido;Escaños en Blanco;888.0
+autonomicas_2026;partido;FE de las JONS;346.0
+autonomicas_2026;partido;IU-Más Soria-Verdes Equo;7468.0
+autonomicas_2026;partido;MEV;442.0
+autonomicas_2026;partido;Mundo+Justo;335.0
+autonomicas_2026;partido;NueveCYL;356.0
+autonomicas_2026;partido;PACMA;880.0
+autonomicas_2026;partido;PANCAL-URCI;128.0
+autonomicas_2026;partido;PCAS-TC;500.0
+autonomicas_2026;partido;PCTE;265.0
+autonomicas_2026;partido;PP;60689.0
+autonomicas_2026;partido;PSOE;56126.0
+autonomicas_2026;partido;Podemos-Alianza Verde;1480.0
+autonomicas_2026;partido;SALF;2275.0
+autonomicas_2026;partido;Vox;29719.0
+autonomicas_2026;partido;XAV;93.0
+generales_2023;partido;Escaños en Blanco;353.0
+generales_2023;partido;España Vaciada;657.0
+generales_2023;partido;FE de las JONS;92.0
+generales_2023;partido;FO;371.0
+generales_2023;partido;Fuerza Cívica;73.0
+generales_2023;partido;PACMA;620.0
+generales_2023;partido;PCTE;183.0
+generales_2023;partido;PP;72578.0
+generales_2023;partido;PSOE;62120.0
+generales_2023;partido;PUM+J;224.0
+generales_2023;partido;Recortes Cero;114.0
+generales_2023;partido;Sumar;16699.0
+generales_2023;partido;Ud.Ca;276.0
+generales_2023;partido;Vox;23983.0
+generales_2026;partido;Escaños en Blanco;768.0
+generales_2026;partido;FE de las JONS;237.0
+generales_2026;partido;FO;556.0
+generales_2026;partido;Frente Amplio;5866.0
+generales_2026;partido;Mundo+Justo;366.0
+generales_2026;partido;PACMA;769.0
+generales_2026;partido;PANCAL-URCI;300.0
+generales_2026;partido;PCTE;279.0
+generales_2026;partido;PP;86778.0
+generales_2026;partido;PSOE;68873.0
+generales_2026;partido;Podemos;822.0
+generales_2026;partido;SALF;1730.0
+generales_2026;partido;Vox;27279.0
+municipales_2023;partido;3E;219.0
+municipales_2023;partido;Ahora Decide;70.0
+municipales_2023;partido;Ciudadanos;3226.0
+municipales_2023;partido;Contigo Avanzamos;2794.0
+municipales_2023;partido;Escaños en Blanco;270.0
+municipales_2023;partido;España Vaciada;391.0
+municipales_2023;partido;FE de las JONS;145.0
+municipales_2023;partido;Fuerza Cívica;72.0
+municipales_2023;partido;PACMA;737.0
+municipales_2023;partido;PCAS-TC;156.0
+municipales_2023;partido;PCTE;253.0
+municipales_2023;partido;PP;58142.0
+municipales_2023;partido;PSOE;58901.0
+municipales_2023;partido;PUM+J;174.0
+municipales_2023;partido;Toma la Palabra;14448.0
+municipales_2023;partido;Ud.Ca;112.0
+municipales_2023;partido;Vox;18738.0
+autonomicas_2022;bloque;Cs_historico;12272.0
+autonomicas_2022;bloque;PP;49354.0
+autonomicas_2022;bloque;PSOE;52217.0
+autonomicas_2022;bloque;Vox;28652.0
+autonomicas_2022;bloque;izquierda_alternativa;12158.0
+autonomicas_2022;bloque;otros;4533.0
+autonomicas_2026;bloque;Cs_historico;1198.0
+autonomicas_2026;bloque;PP;60689.0
+autonomicas_2026;bloque;PSOE;56126.0
+autonomicas_2026;bloque;Vox;29719.0
+autonomicas_2026;bloque;izquierda_alternativa;8948.0
+autonomicas_2026;bloque;otros;6508.0
+generales_2023;bloque;PP;72578.0
+generales_2023;bloque;PSOE;62120.0
+generales_2023;bloque;Vox;23983.0
+generales_2023;bloque;izquierda_alternativa;16699.0
+generales_2023;bloque;otros;2963.0
+generales_2026;bloque;PP;86778.0
+generales_2026;bloque;PSOE;68873.0
+generales_2026;bloque;Vox;27279.0
+generales_2026;bloque;izquierda_alternativa;6688.0
+generales_2026;bloque;otros;5005.0
+municipales_2023;bloque;Cs_historico;3226.0
+municipales_2023;bloque;PP;58142.0
+municipales_2023;bloque;PSOE;58901.0
+municipales_2023;bloque;Vox;18738.0
+municipales_2023;bloque;izquierda_alternativa;14448.0
+municipales_2023;bloque;otros;5393.0

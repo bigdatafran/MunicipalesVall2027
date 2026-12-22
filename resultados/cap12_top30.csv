@@ -1,0 +1,31 @@
+puesto;secc_id;distrito;nombre_barrio;electores;indice;nivel;motivo_principal;heredado
+1;10043;10;PARQUESOL;1529;0.5699882884186661;alta;mucha abstencion de votante afin al PP;False
+2;11032;11;COVARESA;1709;0.5554564584155557;alta;mucha abstencion de votante afin al PP;False
+3;10042;10;PARQUESOL;1549;0.5526868591071632;alta;mucha abstencion de votante afin al PP;False
+4;10029;10;PARQUESOL;1427;0.5520461186639992;alta;mucha abstencion de votante afin al PP;False
+5;09007;9;SAN MARTÍN;1601;0.5373947190846933;alta;mucha abstencion de votante afin al PP;False
+6;11031;11;COVARESA;1900;0.5360793926504231;alta;mucha abstencion de votante afin al PP;False
+7;04041;4;DELICIAS - CANTERAC;970;0.528624529493923;alta;mucha abstencion de votante afin al PP;False
+8;04042;4;DELICIAS - CANTERAC;1202;0.528624529493923;alta;mucha abstencion de votante afin al PP;True
+9;11036;11;LAS VILLAS - VALPARAÍSO;1331;0.5218453875632764;alta;mucha abstencion de votante afin al PP;False
+10;11045;11;LAS VILLAS - VALPARAÍSO;706;0.5218453875632764;alta;mucha abstencion de votante afin al PP;True
+11;11038;11;PARQUE ALAMEDA - PAULA LÓPEZ;1776;0.5149218862088416;alta;mucha abstencion de votante afin al PP;False
+12;10052;10;HUERTA DEL REY;1622;0.5002707600149627;alta;mucho votante de generales que no vota en municipales;False
+13;11026;11;LA RUBIA;1392;0.4936668243809897;alta;mucha abstencion de votante afin al PP;False
+14;02002;2;CAMPO GRANDE;842;0.4914062092278615;alta;mucho votante de generales que no vota en municipales;False
+15;10056;10;HUERTA DEL REY;1666;0.48706000516779513;alta;mucha abstencion de votante afin al PP;False
+16;10051;10;PARQUESOL;1335;0.4835171242689597;alta;mucho votante de generales que no vota en municipales;False
+17;11015;11;PLAZA DE TOROS;1267;0.47983279441174664;alta;mucho votante de generales que no vota en municipales;False
+18;10040;10;PARQUESOL;1166;0.4770831315684553;alta;mucho votante de generales que no vota en municipales;False
+19;05002;5;PLAZA ESPAÑA;1187;0.4761871290205675;alta;mucho votante de generales que no vota en municipales;False
+20;11037;11;COVARESA;1304;0.4709327546012807;alta;mucho votante de generales que no vota en municipales;False
+21;10054;10;PARQUESOL;1076;0.46783732160876457;alta;mucho votante de generales que no vota en municipales;False
+22;10030;10;PARQUESOL;1937;0.46777840697494855;alta;mucha abstencion de votante afin al PP;False
+23;10049;10;ARTURO EYRIES;1088;0.46654983067919203;alta;mucho votante de generales que no vota en municipales;False
+24;11044;11;LAS VILLAS - VALPARAÍSO;1447;0.4569992864804891;alta;mucho votante de generales que no vota en municipales;True
+25;11041;11;LAS VILLAS - VALPARAÍSO;667;0.4569992864804891;alta;mucho votante de generales que no vota en municipales;False
+26;04011;4;DELICIAS - CANTERAC;676;0.449371164545953;alta;techo de crecimiento historico todavia no alcanzado;False
+27;10010;10;HUERTA DEL REY;835;0.4485038276972264;alta;mucho votante de generales que no vota en municipales;False
+28;01003;1;PLAZA MAYOR;838;0.4458000091296388;alta;mucho votante de generales que no vota en municipales;False
+29;10050;10;PARQUESOL;1252;0.44574860572203323;alta;mucho votante de generales que no vota en municipales;False
+30;11039;11;LAS VILLAS - VALPARAÍSO;1303;0.44479447049163323;alta;mucho votante de generales que no vota en municipales;False

@@ -1,0 +1,11 @@
+indicador;valor;unidad;notas
+poblacion_total_municipio_2026_provisional;305023;personas;INE, Censo Anual de Población a 1-1-2026, dato provisional (definitivo en mayo de 2027)
+variacion_poblacion_2021_2026_pct;2.6;%;Variación de la población total del municipio, 2021 a 2026 (provisional)
+pct_poblacion_extranjera_2026;9.1;%;Sobre población total, 2026 (provisional)
+edad_media_ciudad_2024;48.0;años;Media ponderada por sección con la población 2024 del ADRH (último dato definitivo)
+pct_poblacion_65_mas_2024;28.2;%;Media ponderada por sección con la población 2024 del ADRH
+tamano_medio_hogar_2024;2.3;personas/hogar;Media ponderada por sección con la población 2024 del ADRH
+seccion_mas_envejecida_pct_65_mas_2024;08037;secc_id;Sección con mayor % de 65 y más años, ADRH 2024
+seccion_mas_joven_pct_65_mas_2024;04041;secc_id;Sección con menor % de 65 y más años, ADRH 2024
+seccion_mas_poblacion_extranjera_2026;04021;secc_id;Sección con mayor % de población extranjera, 2026 (provisional)
+n_secciones_extranjero_no_comunitario_probable;56;secciones;% extranjera 2023 en el cuartil superior y ratio electores/población 2023 por debajo de la media de la ciudad: indicio de extranjería mayoritariamente no comunitaria, no un dato directo del INE

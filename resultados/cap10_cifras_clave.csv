@@ -1,0 +1,19 @@
+indicador;valor;unidad;notas
+n_secciones_dominio_pp;83;secciones;Secciones clasificadas como Dominio PP (municipales 2023, PP-PSOE-Vox)
+n_secciones_disputa_pp_psoe;41;secciones;Secciones clasificadas como Disputa PP-PSOE (municipales 2023)
+n_secciones_presion_vox;0;secciones;Secciones clasificadas como Presion de Vox (municipales 2023)
+n_secciones_zona_psoe;128;secciones;Secciones clasificadas como Zona PSOE (municipales 2023)
+n_secciones_en_disputa_municipales_2023;41;secciones;Secciones con margen menor de 5 puntos entre el 1o y el 2o (municipales 2023, todos los bloques)
+n_secciones_en_disputa_29n;49;secciones;Secciones con margen menor de 5 puntos entre el 1o y el 2o (29N 2026, todos los bloques)
+pearson_pp_vox_muni2023_29n;-0.383;coef. Pearson;Correlacion ponderada entre la variacion del PP y la de Vox, municipales 2023 a 29N. Sin causalidad ni transferencia de voto
+pearson_pp_psoe_muni2023_29n;-0.518;coef. Pearson;Correlacion ponderada entre la variacion del PP y la del PSOE, municipales 2023 a 29N. Sin causalidad ni transferencia de voto
+pearson_pp_vox_autonomicas_2022_2026;-0.667;coef. Pearson;Correlacion ponderada entre la variacion del PP y la de Vox, autonomicas 2022 a 2026. Sin causalidad ni transferencia de voto
+seccion_mayor_crecimiento_vox;06031;seccion;Seccion con mayor crecimiento de Vox sobre validos, municipales 2023 a 29N
+crecimiento_vox_seccion_top_pts;8.7;puntos;Crecimiento de Vox en esa seccion, municipales 2023 a 29N
+variacion_pp_seccion_top_crecimiento_vox_pts;-1.1;puntos;Variacion del PP en esa misma seccion y periodo
+variacion_psoe_seccion_top_crecimiento_vox_pts;-0.9;puntos;Variacion del PSOE en esa misma seccion y periodo
+crecimiento_medio_vox_top15_pts;7.2;puntos;Crecimiento medio de Vox en las 15 secciones de mayor crecimiento, municipales 2023 a 29N
+variacion_media_pp_top15_crecimiento_vox_pts;4.6;puntos;Variacion media del PP en esas mismas 15 secciones y periodo
+variacion_media_psoe_top15_crecimiento_vox_pts;-3.6;puntos;Variacion media del PSOE en esas mismas 15 secciones y periodo
+pearson_crecimiento_vox_nivel_abstencion_29n;0.297;coef. Pearson;Correlacion ponderada entre el crecimiento de Vox (muni2023-29N) y el nivel de abstencion en el 29N. Sin causalidad
+pearson_crecimiento_vox_cambio_participacion;0.351;coef. Pearson;Correlacion ponderada entre el crecimiento de Vox y el cambio de participacion en el mismo periodo. Sin causalidad
